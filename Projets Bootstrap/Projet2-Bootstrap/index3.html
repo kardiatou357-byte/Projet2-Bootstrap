@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Boutique de parfums artisanaux</title>
+    <!-- Bootstrap 5 CSS (framework choisi pour la réactivité) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<link rel="stylesheet" href="index3.css">
+</head>
+<body>
+    <!-- Navigation avec Bootstrap (responsive navbar) -->
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <!-- Logo / nom de la boutique -->
+                <a class="navbar-brand text-white" href="#">
+                    <i class="fas fa-seedling"></i> Khadija & Parfums
+                </a> 
+                <!-- Bouton hamburger pour mobile -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <!-- Liens de navigation vers les sections -->
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#accueil">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#produits">Nos Parfums</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#nouveautes">Nouveautés</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- Section héro (bannière d'accueil) -->
+    <section id="accueil" class="hero-section">
+        <div class="container">
+            <h1><i class="fas fa-feather-alt"></i> L'art de la senteur</h1>
+            <p>Découvrez notre collection exclusive de parfums artisanaux, élaborés à partir d'ingrédients naturels et précieux. Laissez-vous séduire par des fragrances uniques.</p>
+            <a href="#produits" class="btn btn-shop mt-3"><i class="fas fa-shopping-bag"></i> Explorer la collection</a>
+        </div>
+    </section>
+
+    <!-- ================= SECTION PRODUITS ================= -->
+    <!-- Section produits avec grille Bootstrap responsive -->
+    <section id="produits" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Nos parfums signatures</h2>
+            <div class="row g-4">
+                
+                <!-- Carte produit 1 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="photo-parfuns2.PNG" class="card-img-top" alt="Parfum Ambre Royal">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="product-title">Ambre Royal</h5>
+                            <p class="card-text">Notes chaudes d'ambre, vanille et bois de santal. Un parfum envoûtant pour les soirées d'exception.</p>
+                            <div class="product-price">20 000 FCFA</div>
+                            <div class="mt-auto">
+                                <button class="btn btn-shop w-100"><i class="fas fa-cart-plus"></i> Acheter maintenant</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Carte produit 2 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="photo-parfuns3.PNG" class="card-img-top" alt="Jasmin Blanc">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="product-title">Jasmin Blanc</h5>
+                            <p class="card-text">Frais et floral, avec des touches de bergamote et de musc blanc. La féminité à l'état pur.</p>
+                            <div class="product-price">15 000 FCFA</div>
+                            <div class="mt-auto">
+                                <button class="btn btn-shop w-100"><i class="fas fa-cart-plus"></i> Acheter maintenant</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Carte produit 3 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="photo-parfuns4.PNG" class="card-img-top" alt="Cèdre & Vétiver">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="product-title">Cèdre & Vétiver</h5>
+                            <p class="card-text">Boisé aromatique, cuir et épices douces. Pour l'homme moderne, élégant et naturel.</p>
+                            <div class="product-price">25 000 FCFA</div>
+                            <div class="mt-auto">
+                                <button class="btn btn-shop w-100"><i class="fas fa-cart-plus"></i> Acheter maintenant</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Carte produit 4 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="photo-parfuns5.PNG" class="card-img-top" alt="Rose Mystique">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="product-title">Rose Mystique</h5>
+                            <p class="card-text">Extrait rare de rose de Damas, poivre rose et patchouli. Un parfum floral et captivant.</p>
+                            <div class="product-price">30 000 FCFA</div>
+                            <div class="mt-auto">
+                                <button class="btn btn-shop w-100"><i class="fas fa-cart-plus"></i> Acheter maintenant</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Ligne de produits supplémentaires (option bonus) -->
+            <div class="text-center mt-5">
+                <p class="text-muted">Collection limitée - Flacon de 100 ml</p>
+            </div>
+        </div>
+    </section>
+    <!-- Section Nouveautés (espace réservé pour contenu supplémentaire) -->
+    <section id="nouveautes" class="py-5 bg-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <img src="photo-parfuns6.webp"Nouveau parfum" class="img-fluid rounded-4 shadow">
+                </div>
+                <div class="col-md-6">
+                    <h2 class="fw-bold" style="color:#2c1810;">Nouvelle Collection Printemps 2026</h2>
+                    <p class="lead">Découvrez « Fleur d'Oranger » - un concentré de fraîcheur méditerranéenne.</p>
+                    <p>Élaboré par notre maître parfumeur, ce nectar dévoile des notes pétillantes de néroli, jasmin et miel sauvage. Édition limitée à 500 flacons numérotés.</p>
+                    <button class="btn btn-shop">Précommander <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Section Contact rapide -->
+    <section id="contact" class="py-5" style="background-color: #f5ebe0;">
+        <div class="container text-center">
+            <h2 class="section-title">Restons en contact</h2>
+            <p class="mb-4">Inscrivez-vous à notre newsletter pour recevoir 10% de réduction sur votre première commande.</p>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Votre adresse email" aria-label="Email">
+                        <button class="btn btn-shop" type="button">S'inscrire</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= PIED DE PAGE ================= -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5><i class="fas fa-seedling"></i>Khadija & Parfums</h5>
+                    <p>Depuis 2024 nous créons des fragrances uniques inspirées par la nature et l'artisanat Sénégalais.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Liens rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#produits">Nos parfums</a></li>
+                        <li><a href="#">Livraison & retours</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Suivez-nous</h5>
+                    <div class="social-icons">
+                        <a href="#" class="text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                    <p class="mt-3"><i class="fas fa-phone-alt"></i> 33 800 000 00<br>
+                    <i class="fas fa-envelope"></i> contact@khadijaparfums.com</p>
+                </div>
+            </div>
+            <hr class="bg-white opacity-25">
+            <div class="text-center">
+                <p class="mb-0">2026 Parfums - Tous droits réservés. Design artisanal.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Bootstrap JS Bundle (pour la navbar responsive et les composants) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
